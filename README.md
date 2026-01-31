@@ -1,22 +1,32 @@
-# My AI Project
+# MyAI - ASP.NET Core Project
 
-A personal AI project for learning and experimentation.
+A personal AI project built with ASP.NET Core, MySQL, JavaScript, and Bootstrap.
+
+## Technologies
+
+- ASP.NET Core 8.0
+- MySQL with Entity Framework Core
+- Bootstrap 5.3
+- JavaScript
 
 ## Setup
 
-1. Install dependencies:
+1. Install .NET 8.0 SDK
+2. Install MySQL Server
+3. Update connection string in `appsettings.json`
+4. Restore packages:
    ```bash
-   pip install -r requirements.txt
+   dotnet restore
    ```
-
-2. Run the main application:
+5. Run the application:
    ```bash
-   python src/main.py
+   dotnet run
    ```
 
 ## Project Structure
 
-- `src/` - Source code
-- `tests/` - Test files
-- `docs/` - Documentation
-- `data/` - Data files
+- `Controllers/` - MVC Controllers
+- `Views/` - Razor Views
+- `Models/` - Data Models
+- `Data/` - Entity Framework DbContext
+- `wwwroot/` - Static files (CSS, JS, images)
